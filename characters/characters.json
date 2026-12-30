@@ -1,0 +1,22 @@
+{
+  "ethan": {
+    "name": "Ethan",
+    "heightPercent": 70,
+    "poses": {}
+  },
+  "noah": {
+    "name": "Noah",
+    "heightPercent": 70,
+    "poses": {}
+  },
+  "mia": {
+    "name": "Mia",
+    "heightPercent": 70,
+    "poses": {}
+  },
+  "admin": {
+    "name": "Admin",
+    "heightPercent": 70,
+    "poses": {}
+  }
+}
