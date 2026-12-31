@@ -17,6 +17,6 @@ heightPercent is how tall the character appears on screen. It is the same in eve
 | Character | Status |
 |---|---|
 | Ethan | DESIGN V1 — APPROVED — LOCKED |
-| Noah | Not designed |
+| Noah | DESIGN V1 — APPROVED — LOCKED |
 | Mia | Not designed |
 | Admin | Not designed |
