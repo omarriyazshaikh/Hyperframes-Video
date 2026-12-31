@@ -10,9 +10,11 @@ export function assets() {
   const files = [];
   for (const c of Object.values(read("characters/characters.json")))
     for (const f of Object.values(c.poses)) files.push("characters/" + f);
+  for (const c of Object.values(read("characters/characters.json")))
+    for (const f of c.lockedFiles ?? []) files.push("characters/" + f);
   for (const e of Object.values(read("environments/environments.json")))
     files.push("environments/" + e.image);
-  return files;
+  return [...new Set(files)];
 }
 
 export function hashes() {
@@ -20,10 +22,10 @@ export function hashes() {
 }
 
 export function problems() {
-  const out = assets().filter((f) => !fs.existsSync(path.join(root, f))).map((f) => "Missing picture: " + f);
+  const out = assets().filter((f) => !fs.existsSync(path.join(root, f))).map((f) => "Missing file: " + f);
   if (!fs.existsSync(path.join(root, "continuity/lock.json"))) return out;
   const now = hashes();
   for (const [f, h] of Object.entries(read("continuity/lock.json")))
-    if (now[f] !== h) out.push("Locked picture changed or removed: " + f);
+    if (now[f] !== h) out.push("Locked file changed or removed: " + f);
   return out;
 }

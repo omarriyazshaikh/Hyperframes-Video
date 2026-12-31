@@ -11,3 +11,12 @@ After adding a picture, list it in characters.json, for example:
     "poses": { "front": "ethan/images/front.png" }
 
 heightPercent is how tall the character appears on screen. It is the same in every episode.
+
+## Status
+
+| Character | Status |
+|---|---|
+| Ethan | DESIGN V1 — APPROVED — LOCKED |
+| Noah | Not designed |
+| Mia | Not designed |
+| Admin | Not designed |

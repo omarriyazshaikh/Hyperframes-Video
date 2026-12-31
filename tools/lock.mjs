@@ -8,13 +8,13 @@ const now = hashes();
 const changed = Object.keys(old).filter((f) => old[f] !== now[f]);
 
 if (!assets().length) {
-  console.error("Nothing to lock yet. Add pictures first.");
+  console.error("Nothing to lock yet. Add files first.");
   process.exit(1);
 }
 if (changed.length && !process.argv.includes("--approve-changes")) {
-  console.error("These locked pictures changed:\n" + changed.join("\n"));
+  console.error("These locked files changed:\n" + changed.join("\n"));
   console.error("Only if you meant it, run again with --approve-changes");
   process.exit(1);
 }
 fs.writeFileSync(file, JSON.stringify(now, null, 2) + "\n");
-console.log(`Locked ${Object.keys(now).length} pictures.`);
+console.log(`Locked ${Object.keys(now).length} files.`);
